@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venta de muebles - Cande</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: #e9e5dd;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202020;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto 22px;
+    padding: 16mm;
+    background: #fffaf2;
+    display: flex;
+    flex-direction: column;
+    page-break-after: always;
+    overflow: hidden;
+  }
+
+  header {
+    height: 35mm;
+    display: flex;
+    justify-content: space-between;
+    gap: 14mm;
+    align-items: flex-start;
+    border-bottom: 2px solid #222;
+    padding-bottom: 7mm;
+  }
+
+  .kicker {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    color: #7b6b5c;
+    margin-bottom: 6px;
+  }
+
+  h1 {
+    font-size: 30px;
+    line-height: 1.04;
+    margin: 0 0 5px;
+  }
+
+  .subtitle {
+    margin: 0;
+    color: #75685c;
+    font-size: 14px;
+  }
+
+  .tag {
+    background: #222;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.45fr .8fr;
+    gap: 10mm;
+    padding: 10mm 0;
+  }
+
+  .hero {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #ddd2c5;
+    background: #eee;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  aside {
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    gap: 7mm;
+  }
+
+  .price-card,
+  .detail-card {
+    background: white;
+    border: 1px solid #ddd2c5;
+    border-radius: 16px;
+    padding: 16px;
+  }
+
+  .price-card span,
+  .detail-card span {
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    color: #7b6b5c;
+    font-weight: 800;
+    font-size: 10px;
+    margin-bottom: 8px;
+  }
+
+  .price-card strong {
+    display: block;
+    font-size: 34px;
+    color: #08775d;
+    line-height: 1;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .mini-gallery {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 7mm;
+  }
+
+  .mini-gallery img {
+    border-radius: 16px;
+    border: 1px solid #ddd2c5;
+  }
+
+  footer {
+    border-top: 1px solid #d7ccbf;
+    padding-top: 8px;
+    color: #75685c;
+    font-size: 12px;
+  }
+
+  @media print {
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    body {
+      background: white;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      margin: 0;
+      width: 210mm;
+      height: 297mm;
+      box-shadow: none;
+    }
+  }
+
+  @media screen {
+    .page {
+      box-shadow: 0 10px 35px rgba(0,0,0,.12);
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- PRODUCTO 1 -->
+
+<section class="page">
+
+<header>
+  <div>
+    <div class="kicker">VENTA PARTICULAR</div>
+    <h1>Cama 2 plazas Calm</h1>
+    <p class="subtitle">
+      Base de hierro + colchón híbrido
+    </p>
+  </div>
+
+  <div class="tag">Como nueva</div>
+</header>
+
+<main>
+
+  <div class="hero">
+    <img src="TU_IMAGEN_1.jpg">
+  </div>
+
+  <aside>
+
+    <div class="price-card">
+      <span>Precio</span>
+      <strong>$800.000</strong>
+    </div>
+
+    <div class="detail-card">
+      <span>Detalles</span>
+
+      <ul>
+        <li>1 año de uso</li>
+        <li>Colchón híbrido: resortes + espuma</li>
+        <li>Base de hierro incluida</li>
+        <li>Precio nuevo: $1.200.000</li>
+      </ul>
+    </div>
+
+    <div class="mini-gallery">
+      <img src="TU_IMAGEN_2.jpg">
+      <img src="TU_IMAGEN_3.jpg">
+    </div>
+
+  </aside>
+
+</main>
+
+<footer>
+  Consultame por disponibilidad y retiro
+</footer>
+
+</section>
+
+</body>
+</html>
